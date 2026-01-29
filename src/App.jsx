@@ -3,7 +3,7 @@ import AppRouter from './Router/AppRouter'
 
 function App() {
   return (
-    <div>
+    <div className='font-sans'>
       {/* add appRouter */}
       <AppRouter />
     </div>

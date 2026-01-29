@@ -18,6 +18,7 @@ function TopNavbar() {
                         {/* ข้อมูลกรณีที่มันเล็กลง */}
                         <li><NavLink to="/Home" className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""}>หน้าหลัก</NavLink></li>
                         <li><NavLink to="/About" className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""}>ข้อมูลตัวแทน</NavLink></li>
+                        <li><NavLink to="/Apply" className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""}>ขั้นตอนการสมัคร</NavLink></li>
                     </ul>
                 </div>
                 <NavLink className="btn btn-ghost text-xl " to="/Home">เมืองไทยประกันชีวิต</NavLink>
@@ -25,11 +26,12 @@ function TopNavbar() {
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
                     <li ><NavLink className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""} to="/Home" >หน้าหลัก</NavLink></li>
-                    <li><NavLink className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""} to="/About" >About</NavLink></li>
+                    <li><NavLink className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""} to="/About" >เกี่ยวกับตัวแทน</NavLink></li>
+                    <li><NavLink className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""} to="/Apply" >ขั้นตอนการสมัคร</NavLink></li>
                 </ul>
             </div>
             <div className="navbar-end">
-                <NavLink className="btn" >สนใจสมัครตัวแทน</NavLink>
+                <NavLink className="btn" >ติดต่อตัวแทน</NavLink>
             </div>
         </div>
 
