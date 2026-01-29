@@ -21,7 +21,9 @@ function TopNavbar() {
                         <li><NavLink to="/Apply" className={({ isActive }) => isActive ? "text-pink-500 font-bold" : ""}>ขั้นตอนการสมัคร</NavLink></li>
                     </ul>
                 </div>
-                <NavLink className="btn btn-ghost text-xl " to="/Home">เมืองไทยประกันชีวิต</NavLink>
+                <NavLink className="btn btn-ghost " to="/Home">
+                    <img src="public/Logo/logo.jpg" alt="MTL" className="h-8 mr-2" />
+                </NavLink>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
