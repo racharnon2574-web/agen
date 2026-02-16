@@ -8,10 +8,10 @@ function Home() {
             <div className='flex p-7 justify-around  max-md:flex-col-reverse '>
                 <div className='flex items-center'>
                     <div className='flex-col p-5'>
-                        <h1 className=' text-5xl font-bold text-pink-500 '>เริ่มต้นอาชีพใหม่กับเมืองไทยประกันชีวิต</h1>
-                        <h2 className=' text-2xl '>สร้างรายได้เสริม พร้อมโอกาสเติบโตในอาชีพที่มั่นคง</h2>
+                        <h1 className=' text-5xl font-bold text-pink-500 '>MTLP88 เมืองไทยประกันชีวิต</h1>
+                        <h2 className=' text-2xl '>เปิดโอกาสสู่การเป็นตัวแทนมืออาชีพและที่ปรึกษาทางการเงิน</h2>
                         <div className='flex ' >
-                            <button className="btn btn-secondary m-1">ติดต่อตัวแทน</button>
+                            <button className="btn btn-secondary m-1">สมัครตัวแทน</button>
                             <button className="btn btn-secondary btn-soft m-1">ดูรายละเอียด</button>
                         </div>
                     </div>
@@ -26,33 +26,27 @@ function Home() {
                     <h1 className='text-4xl font-bold text-pink-500 flex justify-center'>ทำไมต้องเป็นตัวแทน MTL Thailand?</h1>
                     <h2 className='text-2xl font-bold text-gray-800 flex justify-center'>สิทธิประโยชน์และโอกาสที่คุณจะได้รับ</h2>
                 </div>
-                {/* เติม */}
-                <div className='flex justify-around pt-7'>
-                    <div className='card bg-base-100 w-96 shadow-sm '><div className="card-body">
-                        <h2 className="card-title">Card Title</h2>
-                        <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                        <div className="card-actions justify-end">
-                            <button className="btn btn-primary">Buy Now</button>
+                {/* ทำไมต้องเป็นตัวแทน */}
+                <div className="pt-7 px-4">
+                    <div className='flex justify-around pt-7'>
+                        <div className='card bg-base-100 w-96 shadow-sm '>
+                            <div className="card-body">
+                                <h2 className="card-title">รายได้ไม่จำกัด</h2>
+                                <p>รายได้จากค่าคอมมิชชั่นและโบนัสตามผลงาน</p>
+                            </div>
                         </div>
-                    </div>
-                    </div>
-
-                    <div className='card bg-base-100 w-96 shadow-sm '><div className="card-body">
-                        <h2 className="card-title">Card Title</h2>
-                        <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                        <div className="card-actions justify-end">
-                            <button className="btn btn-primary">Buy Now</button>
+                        <div className='card bg-base-100 w-96 shadow-sm '>
+                            <div className="card-body">
+                                <h2 className="card-title">ทำงานอิสระ</h2>
+                                <p>ยืดหยุ่นเวลาทำงาน สามารถทำงานเสริมได้</p>
+                            </div>
                         </div>
-                    </div>
-                    </div>
-
-                    <div className='card bg-base-100 w-96 shadow-sm '><div className="card-body">
-                        <h2 className="card-title">Card Title</h2>
-                        <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                        <div className="card-actions justify-end">
-                            <button className="btn btn-primary">Buy Now</button>
+                        <div className='card bg-base-100 w-96 shadow-sm '>
+                            <div className="card-body">
+                                <h2 className="card-title">ฝึกอบรมฟรี</h2>
+                                <p>อบรมความรู้และพัฒนาทักษะการขายอย่างต่อเนื่อง</p>
+                            </div>
                         </div>
-                    </div>
                     </div>
                 </div>
             </div>
